@@ -91,6 +91,7 @@ const cleanCourse = (c: string) =>
     .replace(/\b\w/g, (l) => l.toUpperCase());
 
 // ─── SVG Icons ────────────────────────────────────────────────────────────────
+// @ts-ignore
 
 const Ic = ({ d, w = 14 }: { d: string; w?: number }) => (
   <svg width={w} height={w} viewBox="0 0 24 24" fill="none" stroke="currentColor"
